@@ -1,0 +1,2 @@
+# Les plantilles SCA es desen amb salts de línia LF perquè l'empremta coincideixi amb la del gestor de Wazuh.
+*.yml text eol=lf
